@@ -1,0 +1,11 @@
+TEST 1: Correct Password
+
+Digit=1 → Unlocked=0 Wrong=0
+Digit=2 → Unlocked=0 Wrong=0
+Digit=3 → Unlocked=0 Wrong=0
+Digit=4 → Unlocked=1 Wrong=0
+ TEST 2: Wrong Password
+Digit=1 → Unlocked=0 Wrong=0
+Digit=2 → Unlocked=0 Wrong=0
+Digit=5 → Unlocked=0 Wrong=1
+Digit=4 → Unlocked=0 Wrong=0
